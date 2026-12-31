@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wolfex</title>
+{% include "phone_head.html" %}
+<link rel="stylesheet" href="{{ url_for('static', filename='phone/sign_in.css') }}">
+</head>
+<body>
+<main>
+  <img src="{{ url_for('static', filename='phone/icon-192.png') }}" alt="" width="84" height="84">
+  <h1>Wolfex</h1>
+
+  <section id="addSteps" hidden>
+    <p>Put Wolfex on your Home Screen first:</p>
+    <ol>
+      <li>Tap <strong>Share</strong> in Safari. If you don't see it, tap <strong>⋯</strong> first.</li>
+      <li>Tap <strong>Add to Home Screen</strong>, then <strong>Add</strong>.</li>
+      <li>Open <strong>Wolfex</strong> from its new icon and enter the code from your PC.</li>
+    </ol>
+    <button type="button" id="useHere" class="quiet">Use it in this browser instead</button>
+  </section>
+
+  <form id="codeForm" hidden>
+    <label for="code">Enter the 8-digit code from your PC</label>
+    <input id="code" inputmode="numeric" autocomplete="one-time-code" maxlength="9" placeholder="0000 0000" required>
+    <p class="hint">On your PC, open Wolfex, press PHONE, then "Get a sign-in code".</p>
+    <p class="error" id="error" role="alert"></p>
+    <button type="submit" id="submit">Sign in</button>
+  </form>
+</main>
+<script src="{{ url_for('static', filename='phone/sign_in.js') }}"></script>
+</body>
+</html>

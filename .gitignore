@@ -1,0 +1,50 @@
+# ---- Private data Wolfex writes while it runs. Never commit these. ----
+# Memory, tasks, uploads and generated files
+wolfex_memory_db/
+wolfex_uploads/
+wolfex_files/
+tasks.json
+# Voice profile and recordings
+owner_voice_embedding.npy
+*.npy
+bench_samples/
+bench_results*.txt
+*.wav
+*.mp3
+# Phone sign-in keys, certificates, Telegram owner and connector accounts
+phone_access.json
+phone_wifi/
+telegram.json
+connectors.json
+ai_model.json
+*.pem
+*.key
+*.cer
+*.crt
+*.p12
+*.pfx
+# Security alerts
+security_log.txt
+security_seen.json
+# Any other database or log
+*.sqlite3
+*.db
+*.log
+
+# ---- Secrets ----
+.env
+.env.*
+!.env.example
+
+# ---- Python and tools ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
